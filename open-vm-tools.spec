@@ -8,9 +8,9 @@
 
 Summary:		Open Virtual Machine Tools
 Name:		open-vm-tools
-Version:		13.1.0
-Release:		2
-License:		LGPLv2+
+Version:		13.1.10
+Release:		1
+License:		LGPL-2.0-or-later
 Group:		Emulators
 Url:		https://github.com/vmware/open-vm-tools
 Source0:	https://github.com/vmware/open-vm-tools/archive/refs/tags/stable-%{version}.tar.gz?/%{name}-stable-%{version}.tar.gz
